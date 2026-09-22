@@ -6,7 +6,7 @@
 #    By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/09/21 16:43:13 by mibonill          #+#    #+#              #
-#    Updated: 2026/09/21 18:38:04 by mibonill         ###   ########.fr        #
+#    Updated: 2026/09/22 18:29:15 by mibonill         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -15,7 +15,7 @@ CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
 # Archivos de la parte obligatoria
-SRCS = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c ft_isprint.c ft_strlen.c
+SRCS = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c ft_isprint.c ft_strlen.c ft_memset.c ft_bzero.c ft_memcpy.c ft_memmove.c
 
 # Archivos de la parte bonus (listas enlazadas)
 BONUS = ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c \

@@ -6,12 +6,11 @@
 /*   By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/21 18:35:26 by mibonill          #+#    #+#             */
-/*   Updated: 2026/09/21 18:42:34 by mibonill         ###   ########.fr       */
+/*   Updated: 2026/09/22 16:57:50 by mibonill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stddef.h>
 
 size_t	ft_strlen(const char *s)
 {
