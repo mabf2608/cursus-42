@@ -6,17 +6,17 @@
 /*   By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/23 13:22:06 by mibonill          #+#    #+#             */
-/*   Updated: 2026/09/23 13:46:21 by mibonill         ###   ########.fr       */
+/*   Updated: 2026/09/24 16:02:55 by mibonill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-size_t ft_strlcpy(char *dst, const char *src, size_t dstsize)
+size_t	ft_strlcpy(char *dst, const char *src, size_t dstsize)
 {
 	size_t	srcsize;
-	size_t 	i;
-	
+	size_t	i;
+
 	srcsize = ft_strlen(src);
 	if (dstsize == 0)
 		return (srcsize);
