@@ -6,7 +6,7 @@
 /*   By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/09/25 12:47:23 by mibonill          #+#    #+#             */
-/*   Updated: 2026/09/25 13:05:25 by mibonill         ###   ########.fr       */
+/*   Updated: 2026/09/25 16:57:47 by mibonill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,7 +14,7 @@
 
 char	*ft_strchr(const char *s, int c)
 {
-	int		i;
+	size_t	i;
 	size_t	slen;
 
 	i = 0;
