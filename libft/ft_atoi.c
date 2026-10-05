@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mibonill <mibonill@student.42malaga.c      +#+  +:+       +#+        */
+/*   By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/05 10:34:12 by mibonill          #+#    #+#             */
 /*   Updated: 2026/10/05 12:29:08 by mibonill         ###   ########.fr       */
