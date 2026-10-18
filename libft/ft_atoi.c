@@ -6,13 +6,11 @@
 /*   By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/05 10:34:12 by mibonill          #+#    #+#             */
-/*   Updated: 2026/10/05 12:29:08 by mibonill         ###   ########.fr       */
+/*   Updated: 2026/10/18 10:59:53 by mibonill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
-#include <stdio.h>
 
 int	ft_atoi(const char *str)
 {
@@ -39,18 +37,3 @@ int	ft_atoi(const char *str)
 	n *= sign;
 	return (n);
 }
-/*
-int main(void)
-{
-	const char	test[] = "   -1234sfa";
-	int			res_ft;
-	int			res_orig;
-
-	res_ft = ft_atoi(test);
-	res_orig = atoi(test);
-	printf("Cadena a probar: \"%s\"\n", test);
-	printf("Resultado ft_atoi: %d\n", res_ft);
-	printf("Resultado atoi:    %d\n", res_orig);
-	return (0);
-}
-*/
