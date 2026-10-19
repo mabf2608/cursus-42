@@ -6,7 +6,7 @@
 #    By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/09/21 16:43:13 by mibonill          #+#    #+#              #
-#    Updated: 2026/10/19 16:03:34 by mibonill         ###   ########.fr        #
+#    Updated: 2026/10/19 19:31:25 by mibonill         ###   ########.fr        #
 #                                                                              #
 #  **************************************************************************  #
 
@@ -24,12 +24,22 @@ ft_putnbr_fd.c
 
 OBJS = $(SRCS:.c=.o)
 
+# Variables de fuentes bonus
+BONUS_SRCS = ft_lstnew.c ft_lstadd_front.c ft_lstsize.c ft_lstlast.c ft_lstadd_back.c \
+ft_lstdelone.c ft_lstclear.c ft_lstiter.c ft_lstmap.c
+
+BONUS_OBJS = $(BONUS_SRCS:.c=.o)
+
 # Regla principal
 all: $(NAME)
 
 # Genera la librería estática con los objetos obligatorios
 $(NAME): $(OBJS)
 	ar rcs $(NAME) $(OBJS)
+
+# Regla bonus requerida por el subject y los testers
+bonus: $(OBJS) $(BONUS_OBJS)
+	ar rcs $(NAME) $(OBJS) $(BONUS_OBJS)
 
 # Regla para compilar cada .c en .o
 %.o: %.c
@@ -47,4 +57,4 @@ fclean: clean
 re: fclean all
 
 # Evita conflictos con nombres de archivos locales
-.PHONY: all clean fclean re
+.PHONY: all clean fclean re bonus
