@@ -6,7 +6,7 @@
 /*   By: mibonill <mibonill@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/19 18:57:42 by mibonill          #+#    #+#             */
-/*   Updated: 2026/10/19 19:32:04 by mibonill         ###   ########.fr       */
+/*   Updated: 2026/10/21 02:25:41 by mibonill         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,10 +28,10 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 		if (!nodo)
 		{
 			del(contenido);
-			ft_lstclear(l, del);
+			ft_lstclear(&l, del);
 			return (NULL);
 		}
-		ft_lstadd_back(l, nodo);
+		ft_lstadd_back(&l, nodo);
 		lst = lst->next;
 	}
 	return (l);
