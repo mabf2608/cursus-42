@@ -42,6 +42,7 @@ cc -Wall -Wextra -Werror main.c -L. -lft -o program
 
 ### AI Usage
 *Note:* AI was not used to write the core algorithmic logic or internal loop mechanisms of the library functions, ensuring that all code behavior was designed natively by the student.
+
 Artificial Intelligence was used strictly as a support tool for:
 - **Conceptual review:** Clarifying edge cases (`size_t` overflow in `ft_calloc`, `INT_MIN` handling in `ft_putnbr_fd`, and pointer manipulation in `t_list`).
 - **Environment & Testing:** Troubleshooting third-party test suites (`Francinette`) and `Makefile` targets.
