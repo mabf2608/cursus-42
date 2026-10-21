@@ -1,0 +1,26 @@
+# Compilación y binarios
+*.o
+*.a
+*.out
+*.so
+*.gch
+
+# Testers (Sfabi, Tripouille, Francinette, etc.)
+libft_tester/
+libftTester/
+francinette/
+grademe/
+Libft-War-Machine/
+libft-unit-test/
+
+# Archivos temporales y de editores
+*~
+*.swp
+*.swo
+.DS_Store
+.vscode/
+.idea/
+
+# Reportes y logs
+*.log
+deepthought
