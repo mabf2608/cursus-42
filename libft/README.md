@@ -1,49 +1,49 @@
-*This project has been created as part of the 42 curriculum by mibonill.*
+*Este proyecto ha sido creado como parte del currículo de 42 por mibonill.*
 
 # Libft
 
-## Description
-**Libft** is the first project of the 42 curriculum. Its objective is to build a custom static C library (`libft.a`) containing re-implementations of standard `libc` functions alongside additional utilities for string manipulation, memory management, file descriptor output, and singly linked lists.
+## Descripción
+**Libft** es el primer proyecto del currículo de 42. Su objetivo es construir una librería estática personalizada en C (`libft.a`) que contiene reimplementaciones de funciones estándar de `libc`, junto con utilidades adicionales para la manipulación de cadenas, gestión de memoria, salida por descriptores de archivo y listas enlazadas simples.
 
-### Detailed Description of the Library
-- **Part 1 — Libc Functions:** Standard C library clones matching their `man` behaviors:
-  - *Characters:* `ft_isalpha`, `ft_isdigit`, `ft_isalnum`, `ft_isascii`, `ft_isprint`, `ft_toupper`, `ft_tolower`.
-  - *Memory:* `ft_memset`, `ft_bzero`, `ft_memcpy`, `ft_memmove`, `ft_memchr`, `ft_memcmp`, `ft_calloc`.
-  - *Strings & Conversion:* `ft_strlen`, `ft_strlcpy`, `ft_strlcat`, `ft_strchr`, `ft_strrchr`, `ft_strncmp`, `ft_strnstr`, `ft_strdup`, `ft_atoi`.
-- **Part 2 — Additional Functions:** Custom helpers not included in standard `libc`:
-  - *String manipulation:* `ft_substr`, `ft_strjoin`, `ft_strtrim`, `ft_split`, `ft_itoa`, `ft_strmapi`, `ft_striteri`.
-  - *File descriptor output:* `ft_putchar_fd`, `ft_putstr_fd`, `ft_putendl_fd`, `ft_putnbr_fd`.
-- **Part 3 — Linked Lists (`t_list`):** Functions to create, modify, iterate, and free dynamic singly linked lists:
+### Descripción detallada de la librería
+- **Parte 1 — Funciones de Libc:** Clones de la librería estándar de C que replican el comportamiento descrito en su `man`:
+  - *Caracteres:* `ft_isalpha`, `ft_isdigit`, `ft_isalnum`, `ft_isascii`, `ft_isprint`, `ft_toupper`, `ft_tolower`.
+  - *Memoria:* `ft_memset`, `ft_bzero`, `ft_memcpy`, `ft_memmove`, `ft_memchr`, `ft_memcmp`, `ft_calloc`.
+  - *Cadenas y conversión:* `ft_strlen`, `ft_strlcpy`, `ft_strlcat`, `ft_strchr`, `ft_strrchr`, `ft_strncmp`, `ft_strnstr`, `ft_strdup`, `ft_atoi`.
+- **Parte 2 — Funciones adicionales:** Funciones auxiliares personalizadas no incluidas en la `libc` estándar:
+  - *Manipulación de cadenas:* `ft_substr`, `ft_strjoin`, `ft_strtrim`, `ft_split`, `ft_itoa`, `ft_strmapi`, `ft_striteri`.
+  - *Salida por descriptor de archivo:* `ft_putchar_fd`, `ft_putstr_fd`, `ft_putendl_fd`, `ft_putnbr_fd`.
+- **Parte 3 — Listas enlazadas (`t_list`):** Funciones para crear, modificar, iterar y liberar listas enlazadas simples dinámicas:
   - `ft_lstnew`, `ft_lstadd_front`, `ft_lstsize`, `ft_lstlast`, `ft_lstadd_back`, `ft_lstdelone`, `ft_lstclear`, `ft_lstiter`, `ft_lstmap`.
 
-## Instructions
+## Instrucciones
 
-### Compilation
-Run the following `Makefile` rules from the root of the repository:
+### Compilación
+Ejecuta las siguientes reglas del `Makefile` desde la raíz del repositorio:
 
 ```bash
-make        # Compiles mandatory functions into libft.a
-make clean  # Removes object files (.o)
-make fclean # Removes object files and libft.a
-make re     # Recompiles the library from scratch
+make        # Compila las funciones obligatorias en libft.a
+make clean  # Elimina los archivos objeto (.o)
+make fclean # Elimina los archivos objeto y libft.a
+make re     # Recompila la librería desde cero
 ```
 
-### Usage
-Include `#include "libft.h"` in your C files and link the static library when compiling:
+### Uso
+Incluye `#include "libft.h"` en tus archivos C y enlaza la librería estática al compilar:
 
 ```bash
 cc -Wall -Wextra -Werror main.c -L. -lft -o program
 ```
 
-## Resources
-- [CS50 man-pages](https://manual.cs50.io/): Clear, student-friendly documentation for standard C library functions.
-- [Linux man-pages](https://man7.org/linux/man-pages/): Official specifications for `libc` functions and `bsd/string.h`.
-- *The C Programming Language* (Kernighan & Ritchie): Reference for pointer arithmetic and linked list structures.
+## Recursos
+- [CS50 man-pages](https://manual.cs50.io/): Documentación clara y accesible para estudiantes sobre las funciones de la librería estándar de C.
+- [Linux man-pages](https://man7.org/linux/man-pages/): Especificaciones oficiales para las funciones de `libc` y `bsd/string.h`.
+- *The C Programming Language* (Kernighan & Ritchie): Referencia para aritmética de punteros y estructuras de listas enlazadas.
 
-### AI Usage
-*Note:* AI was not used to write the core algorithmic logic or internal loop mechanisms of the library functions, ensuring that all code behavior was designed natively by the student.
+### Uso de IA
+*Nota:* No se utilizó IA para escribir la lógica algorítmica principal ni los mecanismos internos de bucles de las funciones de la librería, garantizando que todo el comportamiento del código fuera diseñado de forma nativa por el estudiante.
 
-Artificial Intelligence was used strictly as a support tool for:
-- **Conceptual review:** Clarifying edge cases (`size_t` overflow in `ft_calloc`, `INT_MIN` handling in `ft_putnbr_fd`, and pointer manipulation in `t_list`).
-- **Environment & Testing:** Troubleshooting third-party test suites (`Francinette`) and `Makefile` targets.
-- **Documentation:** Structuring and summarizing this `README.md` according to the subject requirements.
+La Inteligencia Artificial (Gemini Flash 3.8) se utilizó estrictamente como herramienta de apoyo para:
+- **Revisión conceptual:** Aclaración de casos límite (desbordamiento de `size_t` en `ft_calloc`, manejo de `INT_MIN` en `ft_putnbr_fd` y manipulación de punteros en `t_list`).
+- **Entorno y pruebas:** Resolución de problemas con suites de pruebas de terceros (`Francinette`) y reglas del `Makefile`.
+- **Documentación:** Estructuración y resumen de este `README.md` de acuerdo con los requisitos del proyecto.
